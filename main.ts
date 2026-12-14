@@ -3,7 +3,7 @@ import fs from "fs";
 process.umask(0o022);
 
 const excuse =
-  "Sorry I'm late: I arrived early, panicked I had the wrong day, went home to check, and now I'm actually late.";
+  "Sorry I'm late: I arrived early, panicked I had the wrong day, went home to check, and returned with the lateness I was avoiding.";
 
 // Gate from RULES.txt: /output/entry.txt is UTF-8 text of 1 to 140
 // characters, not only white space.
